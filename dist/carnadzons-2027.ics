@@ -4,15 +4,17 @@ PRODID:-//Carnadzons//Carnaval Egypte 2027//FR
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:carnadzons-egypte-20270130@carnadzons.ch
-DTSTAMP:20261027T191849Z
-SEQUENCE:1
+DTSTAMP:20261130T200000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Carna’dzons 2027 — Au royaume des pharaons
 LOCATION:Salle de gym de Saint-Martin\, 1969 Saint-Martin\, Valais
 DESCRIPTION:Carnaval de Saint-Martin sur le thème de l’Égypte. Entrée 
- gratuite. Retour en Lunbabus prévu : horaires et parcours à venir. Progr
- amme et horaires de la fête à venir. Contact : contact@carnadzons.ch
+ gratuite.\nProgramme : dès 14h arrivée des guggens et apéro sur la plac
+ e de l’église\, 16h27 début du cortège\, dès 17h20 carrousel de gugg
+ ens\, dès 00h00 bal avec DJ.\nRetour en Lunbabus prévu : horaires et par
+ cours à venir. Contact : contact@carnadzons.ch
 URL:https://www.carnadzons.ch
 END:VEVENT
 END:VCALENDAR

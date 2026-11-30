@@ -35,7 +35,7 @@
 - Committee correction 10 November 2026: Théo Rossier replaces Mathieu Dayer (role Construction and society Les Chenegaudes kept from the previous entry, not separately confirmed).
 - 10 November 2026: the user confirmed the black/gold 2027 SVG poster as the 2027 poster and asked to remove every « proposition » label. It is captioned « Affiche 2027 » with the link « Voir l’affiche ».
 - Preserve the entrance smoothing stop condition, reduced motion path, and orientation handoff state; do not reintroduce the removed pinned four-scene sequence.
-- The FAQ content is shared between the homepage and /faqs/ through scripts/faq-content.json. The user confirmed free admission for 2027 and a Lunbabus return shuttle; its times, stops and route are still unconfirmed. Do not restore the old 2026 departure at 02:00 or the cortège at 16:26.
+- The FAQ content is shared between the homepage and /faqs/ through scripts/faq-content.json. The user confirmed free admission for 2027 and a Lunbabus return shuttle; its times, stops and route are still unconfirmed. Do not restore the old 2026 departure at 02:00 or the cortège at 16:26. 30 November 2026: the user confirmed the 2027 programme: from 14h arrival of the guggens and apéro on the place de l’église, 16h27 start of the cortège, from 17h20 carrousel de guggens, from 00h00 ball with DJ. It is shown in the Rendez-vous « Programme » row, the FAQ and the .ics description.
 
 ## Engraved cow and village previews
 
