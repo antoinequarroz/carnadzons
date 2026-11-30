@@ -136,3 +136,10 @@ The only added event text is free admission, already confirmed by the user for20
 ## Refined temple inscriptions · revision34 · 28 October 2026
 
 The user disliked the hieroglyph-like icons on the poster's temple. The isolated cow and lotus drawings are replaced by two original matched vertical cartouches, with an eye inspired by the Eye of Horus, an ankh, solar discs and water lines. Their axes follow the pylons, and dark incision edges plus restrained patinated gold create a carved appearance. These are decorative Egyptian-inspired compositions, with no translated inscription claimed. The cow motif is preserved in the existing engraved background. The source change is limited to the pylon engraving group; the typography, poster layout, temple architecture, confirmed facts and text remain unchanged. Poster, publication and story are regenerated together, including live-text editable and outlined vectors. The website poster/query and alternative text are updated; no social publication is performed.
+
+## Zikadonf, 30 November 2026
+
+The user asked to add the Guggenmusik Zikadonf in second position, presented like the other invited guggens. The copy summarises the history on https://www.zikadonf.ch/ (founded 1 February 2002 in Saint-Léonard by 16 friends, now more than 45 members, godmother clique Eksapette, outings since 2003 in Sion, Monthey, Martigny, Savièse, Besançon, Bastia, Tournai).
+
+- Zikadonf logo: https://static.wixstatic.com/media/544ee7_09bc4d03dbc54502bbacdac91b798b68~mv2.jpg from https://www.zikadonf.ch/ (1011×597 JPEG on white). Cropped to the round badge, outside of the circle made transparent, resized to 360×357. Local assets/guggens/zikadonf-logo.png.
+- Zikadonf group photograph: https://static.wixstatic.com/media/544ee7_457096e8bebc4ca3bd36b81439be7c1b~mv2.jpg from https://www.zikadonf.ch/, resized to 1200×800. Local assets/guggens/zikadonf-groupe.jpg.
