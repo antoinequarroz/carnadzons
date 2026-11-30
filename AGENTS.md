@@ -30,6 +30,7 @@
 
 - Section order: presentation, theme/poster, invited guggens, char, committee, FAQ, final date/venue. Navbar order: Accueil, Qui sommes-nous, Thème, Char, Comité, FAQ, Contact. The header brand has no cow icon.
 - The user confirmed Les Chenegaudes and Les Gugg’Dragons for 2027. Committee membership was confirmed unchanged.
+- 30 November 2026: the user added the Guggenmusik Zikadonf (Saint-Léonard, https://www.zikadonf.ch/) in second position, presented like the other two. Order: Chenegaudes, Zikadonf, Gugg’Dragons. The 2027 poster SVG was left unchanged.
 - Subsequent committee correction: replace Charlotte with Xavier Pralong (Décoration, La Coccinelle) and add Mathis Pralong (La Coccinelle). The surname is Pralong, with a final g; Mathis has no specific function confirmed beyond committee membership.
 - Committee correction 10 November 2026: Théo Rossier replaces Mathieu Dayer (role Construction and society Les Chenegaudes kept from the previous entry, not separately confirmed).
 - 10 November 2026: the user confirmed the black/gold 2027 SVG poster as the 2027 poster and asked to remove every « proposition » label. It is captioned « Affiche 2027 » with the link « Voir l’affiche ».
